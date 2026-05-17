@@ -1,0 +1,70 @@
+body{
+    margin:0;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background: #e9e7fd;
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    height: 100vh;
+}
+
+#container{
+    text-align:center;
+}
+
+#player{
+    margin-bottom: 20px;
+    outline: auto;
+    color:#4f3ff0;
+}
+
+#grid{
+    display: grid;
+    grid-template-columns: repeat(7, 70px);
+    gap: 8px;
+    background: #4f3ff0;
+    padding: 10px;
+    border-radius:10px;
+}
+
+.cell{
+    width:70px;
+    height:70px;
+    background: #d5deff;
+    border-radius:10px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.btn{
+    width:50px;
+    height:50px;
+    border-radius:50%;
+    border:none;
+    cursor:pointer;
+}
+
+.player1{
+    background:#34c471;
+}
+
+.player2{
+    background:#df3670;
+}
+
+#reset{
+    margin-top:20px;
+    padding:10px 20px;
+    border:2px solid #3a13fd;
+    background:transparent;
+    color:#4f3ff0;
+    cursor:pointer;
+    border-radius:10px;
+    display:inline-block;
+}
+
+#reset:hover{
+    background-color:#4f3ff0;
+    color:white;
+}
